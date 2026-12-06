@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahulat App - Aap Ki Har Zaroorat Ka Hal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">Sahulat<span>App</span></div>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Service talaash karein (e.g. Electrician, Delivery)...">
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Aap Ki Har <span>Sahulat</span>, Aik Click Par</h1>
+        <p>Ghar baithay bharosay mand aur tezz tareen services book karein.</p>
+        
+        <!-- Category Filters -->
+        <div class="categories" id="categoryButtons">
+            <button class="cat-btn active" data-category="All">Sab Services</button>
+            <button class="cat-btn" data-category="Home">Home Repair</button>
+            <button class="cat-btn" data-category="Tech">Tech & IT</button>
+            <button class="cat-btn" data-category="Delivery">Delivery</button>
+        </div>
+    </section>
+
+    <!-- Services Grid (Loaded from JSON) -->
+    <main class="container">
+        <div class="services-grid" id="servicesContainer">
+            <!-- JavaScript yahan JSON se cards load karega -->
+        </div>
+    </main>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <h2 id="modalTitle">Service Book Karein</h2>
+            <p id="modalPrice" class="price-tag"></p>
+            <form id="bookingForm">
+                <input type="text" id="userName" placeholder="Aap ka Poora Naam" required>
+                <input type="tel" id="userPhone" placeholder="Mobile Number (03XX-XXXXXXX)" required>
+                <input type="text" id="userAddress" placeholder="Aap ka Mukammal Pata" required>
+                <button type="submit" class="btn-primary">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Sahulat App. Tamam Huqooq Mehfooz Hain.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

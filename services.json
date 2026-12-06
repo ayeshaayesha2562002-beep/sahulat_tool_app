@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Expert Electrician",
+    "category": "Home",
+    "icon": "⚡",
+    "description": "Ghar ki wiring, UPS installation, aur har qisam ke electrical faults ka fori hal.",
+    "price": "Rs. 800 se shuru"
+  },
+  {
+    "id": 2,
+    "title": "Plumber Service",
+    "category": "Home",
+    "icon": "🔧",
+    "description": "Pipe leakage, water tank fitting, aur bathroom accessories ki mukammal marammat.",
+    "price": "Rs. 700 se shuru"
+  },
+  {
+    "id": 3,
+    "title": "Laptop & PC Repair",
+    "category": "Tech",
+    "icon": "💻",
+    "description": "Windows installation, hardware upgrade, aur software issues ke liye mahir technician.",
+    "price": "Rs. 1,200 se shuru"
+  },
+  {
+    "id": 4,
+    "title": "Same-Day Parcel Delivery",
+    "category": "Delivery",
+    "icon": "🛵",
+    "description": "Shehar ke andar koi bhi zaroori saman ya documents mehfooz tareeqay se bhejein.",
+    "price": "Rs. 250 se shuru"
+  },
+  {
+    "id": 5,
+    "title": "AC Repair & Service",
+    "category": "Home",
+    "icon": "❄️",
+    "description": "Split aur Inverter AC ki master service, gas refilling aur cooling issues ka hal.",
+    "price": "Rs. 1,500 se shuru"
+  },
+  {
+    "id": 6,
+    "title": "Home Wi-Fi & Network Setup",
+    "category": "Tech",
+    "icon": "📶",
+    "description": "Router configuration, signal boosters aur internet speed optimization service.",
+    "price": "Rs. 1,000 se shuru"
+  }
+]
